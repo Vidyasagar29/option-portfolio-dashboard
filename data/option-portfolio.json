@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T07:32:26Z",
+  "lastUpdated": "2026-12-16T04:43:03Z",
   "config": {
     "quantity": 2475,
     "putStrike": 26000,
@@ -1967,6 +1967,14 @@
       "callPrice": 0.0,
       "portfolioValue": 64963951.141603,
       "pnl": 931244.540712
+    },
+    {
+      "date": "2026-12-16",
+      "spot": 25772.1,
+      "putPrice": 383.6728,
+      "callPrice": 0.0,
+      "portfolioValue": 64735537.679946,
+      "pnl": 702831.079055
     }
   ]
 }
